@@ -19,7 +19,8 @@
 *Пример*
 ::
 
- class CMyClass {
+ class CMyClass 
+ {
 
     public function CMyClass($name)
     {
@@ -30,7 +31,8 @@
     /**
      * @return CMyClass
      */
-    public static function getInstance() {
+    public static function getInstance() 
+    {
         return self::$instance;
     }
 
